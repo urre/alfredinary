@@ -1,6 +1,7 @@
 {
   "name": "alfredinary",
-  "version": "0.13.2",
+  "version": "1.0.0",
+  "type": "module",
   "description": "Take screenshot, upload to Cloudinary. Get back https image link to clipboard.",
   "main": "index.js",
   "keywords": [
@@ -9,8 +10,7 @@
     "cloudinary",
     "alfred",
     "alfred-workflow",
-    "workflow",
-    "alfy"
+    "workflow"
   ],
   "author": {
     "name": "Urban Sanden",
@@ -22,14 +22,10 @@
     "url": "https://github.com/urre/alfredinary.git"
   },
   "engines": {
-    "node": ">=4.2.4"
+    "node": ">=22.0.0"
   },
   "scripts": {
-    "postinstall": "./node_modules/alfy/init.js"
-  },
-  "dependencies": {
-    "alfy": "^0.10.0",
-    "cloudinary": "^1.25.0",
-    "dotenv": "^8.2.0"
+    "start": "node index.js",
+    "test": "node --test"
   }
 }
